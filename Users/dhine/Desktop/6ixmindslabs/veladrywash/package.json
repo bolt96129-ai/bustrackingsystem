@@ -1,0 +1,11 @@
+{
+  "name": "veladrywash",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "concurrently \"npm run dev --prefix Receipt_printer\" \"node backend/server.js\""
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}

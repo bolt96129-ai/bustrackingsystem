@@ -1,0 +1,14 @@
+{
+  "name": "smart-bus-tracker",
+  "version": "1.0.0",
+  "description": "Full-stack smart bus tracking system with real-time GPS and ETA",
+  "scripts": {
+    "start": "concurrently \"npm run start --prefix backend\" \"npm run dev --prefix frontend\"",
+    "backend": "npm run start --prefix backend",
+    "frontend": "npm run dev --prefix frontend",
+  "install-all": "npm install && cd backend && npm install && cd ../frontend && npm install && cd .."
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
